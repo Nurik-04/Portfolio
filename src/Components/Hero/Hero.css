@@ -1,0 +1,9 @@
+.hero{
+    background: var(--bg-bl); 
+}
+.hero__container{
+    border: 1px solid gainsboro;
+    color: var(--t-color);
+    padding-top: 80px;
+}
+
