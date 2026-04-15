@@ -10,11 +10,13 @@ import './App.css'
 const App = () => {
   return (
     <>
-      <Header/>
-      <Hero/>
-      <About/>
-      <Portfolio/>
-      <Footer/>
+      <Header />
+      <main>
+        <Hero />
+        <About />
+        <Portfolio />
+      </main>
+      <Footer />
     </>
   )
 }
