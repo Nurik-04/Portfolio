@@ -1,4 +1,9 @@
 import React from "react";
+// import { SiHtml5 } from "react-icons/si";
+
+// IMGES
+// import body from '../images/body__img.png';
+// import emoji from '../images/emoji.png';
 import './Hero.css'
 
 const Hero = () => {
@@ -6,12 +11,22 @@ const Hero = () => {
     <main className="hero">
       <div className="container">
         <div className="hero__container">
-          <p>
+          <span className="hero__subtitle">Hello</span>
+          <h1 className="hero__title">I’m Nurdaulet Alpisbayev</h1>
+          <p className="hero__text">
             I've been doing front-end development for a year now. Do you need a
             website design, or maybe a turnkey website? Then contact me
           </p>
-          <h1>;Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint, ratione iusto ipsam ullam aliquid dolor id, asperiores unde, odit delectus nam necessitatibus. Eligendi pariatur quidem nobis ut reprehenderit sint itaque ratione incidunt deleniti obcaecati provident libero, repellendus sunt numquam sed illum repudiandae tempora dolore esse consequuntur saepe. Magni vel est molestiae nihil sunt deserunt, obcaecati voluptas, tempore vero, porro atque. Illum tempore veritatis nobis assumenda doloremque rem ut adipisci placeat iusto, soluta ipsa cupiditate, obcaecati et cum magni neque dolores saepe laudantium voluptatum eveniet pariatur maiores accusamus quibusdam consequatur? Ullam expedita asperiores perspiciatis minima, minus eveniet porro error animi alias.</h1>
         </div>
+        {/* <div className="hero__img__box">
+          <div className="hero__efekt__box">
+            <div><SiHtml5 /></div>
+            <div><SiHtml5 /></div>
+            <div><SiHtml5 /></div>
+          </div>
+          <img src={body} alt="" className="hero__img__one" />
+          <img src={emoji} alt="" className="hero__img__two" />
+        </div> */}
       </div>
     </main>
   );
